@@ -8,7 +8,7 @@
 
 ---
 
-## 📌 Problem & Impact (20 Points)
+## 📌 Problem & Impact
 
 Job seekers in Southeast Asia and Indonesia face increasing threats of **online job scams and human trafficking** (as highlighted by IOM Indonesia & UNODC). Victims are lured by fake overseas job offers (e.g. Customer Service in Thailand/Cambodia offering IDR 25M/month with no experience required) and coerced into scam centres.
 
@@ -16,7 +16,7 @@ Job seekers in Southeast Asia and Indonesia face increasing threats of **online 
 
 ---
 
-## 🤖 Gemma Model & Agentic Integration (20 Points)
+## 🤖 Gemma Model & Agentic Integration
 
 * **Target Model**: `publishers/google/models/gemma-4-26b-a4b-it-maas`
 * **Agentic Workflow Architecture**:
@@ -26,14 +26,14 @@ Job seekers in Southeast Asia and Indonesia face increasing threats of **online 
 
 ---
 
-## ☁️ Google Cloud & Antigravity Utilisation (30 Points)
+## ☁️ Google Cloud & Antigravity Utilisation
 
 * **Google Cloud Vertex AI MaaS**: Hosted endpoint `https://us-central1-aiplatform.googleapis.com/v1/publishers/google/models/gemma-4-26b-a4b-it-maas:predict`
 * **Antigravity CLI (AGY)**: Full agentic software development lifecycle (scaffolding, domain modeling, SOLID refactoring, component generation, and verification).
 
 ---
 
-## 🚀 Quick Start & Testing Instructions (10 Points)
+## 🚀 Quick Start & Testing Instructions
 
 ### Prerequisites
 * Node.js v18+
@@ -42,7 +42,8 @@ Job seekers in Southeast Asia and Indonesia face increasing threats of **online 
 ### Installation & Running Locally
 ```bash
 # Clone repository and navigate to project folder
-cd info-loker
+git clone https://github.com/novitaguok/Inpo-Loker.git
+cd Inpo-Loker
 
 # Install dependencies
 npm install
@@ -57,7 +58,7 @@ npm run build
 The application will be accessible at: `http://localhost:5173/`
 
 ### Test Scenarios (Golden Demo)
-1. **Persona Rina (Critical Scam)**: Click **`[Golden Demo] Persona Rina: CS Thailand Rp 25jt`** preset on the home page.
+1. **Persona Rina (Critical Scam)**: Click **`Persona Rina: CS Thailand Rp 25jt`** preset on the home page.
 2. **Urgent Safety Mode**: Click the prominent **`"Saya Berangkat < 48 Jam Lagi!"`** button in the header bar.
 3. **Gemma Architecture Inspector**: Click **`GEMMA ARCHITECTURE INSPECTOR`** in the header to view live system prompts, JSON schemas, and GCP integration mappings.
 4. **Evidence Export**: On the Analysis tab, click **`Ekspor Evidence Pack (.txt)`** to download the generated evidence report.
