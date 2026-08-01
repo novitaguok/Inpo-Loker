@@ -321,7 +321,7 @@ Adjust this list based on what is actually working at submission time.
 
 - **Public repository:** `https://github.com/novitaguok/Inpo-Loker.git`
 - **Kaggle Notebook:** `N/A`
-- **Deployed application:** `http://localhost:5173/`
+- **Deployed application:** `https://novitaguok.github.io/Inpo-Loker/`
 - **Public YouTube demo:** `[FILL YOUTUBE URL]`
 - **Public Medium or Dev.to article:** `[FILL BLOG URL]`
 

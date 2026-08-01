@@ -1,6 +1,8 @@
-# KerjaAman Lite — AI Job-Offer Safety Triage Powered by Gemma
+# inpoLoker — AI Job-Offer Safety Triage Powered by Gemma
 
 > **Tagline:** Cek dulu sebelum berangkat.  
+> **Deployed Live App:** [https://novitaguok.github.io/Inpo-Loker/](https://novitaguok.github.io/Inpo-Loker/)  
+> **Repository:** [https://github.com/novitaguok/Inpo-Loker](https://github.com/novitaguok/Inpo-Loker)  
 > **Model Target:** `publishers/google/models/gemma-4-26b-a4b-it-maas` (Google Cloud Vertex AI MaaS)  
 > **Built with:** Google Antigravity CLI (AGY) Agentic Developer Tools
 
@@ -10,7 +12,7 @@
 
 Job seekers in Southeast Asia and Indonesia face increasing threats of **online job scams and human trafficking** (as highlighted by IOM Indonesia & UNODC). Victims are lured by fake overseas job offers (e.g. Customer Service in Thailand/Cambodia offering IDR 25M/month with no experience required) and coerced into scam centres.
 
-**KerjaAman** acts as a **digital bodyguard** — an AI-powered job-offer risk checker that helps job seekers pause, verify, and make safer decisions before paying deposits, handing over passports, or traveling.
+**inpoLoker** acts as a **digital bodyguard** — an AI-powered job-offer risk checker that helps job seekers pause, verify, and make safer decisions before paying deposits, handing over passports, or traveling.
 
 ---
 
