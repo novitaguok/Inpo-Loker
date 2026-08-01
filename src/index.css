@@ -1,0 +1,145 @@
+/* Google Stitch Design System - Vigilant Guardian Theme (Exact Stitch Specs) */
+:root {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Stitch Theme Colors */
+  --color-primary: #000666; /* Stitch Primary Deep Blue */
+  --color-primary-container: #1a237e;
+  --color-on-primary-container: #8690ee;
+  --color-primary-fixed: #e0e0ff;
+
+  --color-surface: #fbf8ff;
+  --color-surface-gray: #F5F7F9;
+  --color-surface-container: #efecf5;
+  --color-surface-card: #ffffff;
+  
+  --color-on-surface: #1b1b21;
+  --color-on-surface-variant: #454652;
+  
+  --color-border-subtle: #E0E4EB;
+  --color-outline: #767683;
+  --color-outline-variant: #c6c5d4;
+
+  /* Risk & Status Colors */
+  --color-critical-risk: #D32F2F;
+  --color-critical-bg: #FEEBEE;
+  --color-critical-border: #FFCDD2;
+
+  --color-warning-amber: #F57C00;
+  --color-warning-bg: #FFF3E0;
+  --color-warning-border: #FFE0B2;
+
+  --color-safe-success: #388E3C;
+  --color-safe-bg: #E8F5E9;
+  --color-safe-border: #C8E6C9;
+
+  --color-info-blue: #0288D1;
+  --color-info-bg: #E1F5FE;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 6, 102, 0.08);
+  --shadow-lg: 0 10px 25px rgba(0, 6, 102, 0.12);
+  --shadow-hover: 0 12px 30px rgba(0, 6, 102, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.mono-font {
+  font-family: var(--font-mono);
+}
+
+/* Stitch Background Grid */
+.grid-bg {
+  background-image: radial-gradient(circle at 2px 2px, #E0E4EB 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Bento Cards */
+.bento-card {
+  transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.2s ease;
+}
+
+.bento-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 6, 102, 0.08);
+}
+
+.button-interactive {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.button-interactive:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+.button-interactive:active {
+  transform: translateY(0);
+}
+
+/* Checklist active animation */
+.checklist-item:has(input:checked) {
+  opacity: 0.75;
+  background-color: var(--color-safe-bg);
+  border-color: var(--color-safe-success);
+}
+
+/* Animations */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1.5s linear infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-outline-variant);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-outline);
+}
