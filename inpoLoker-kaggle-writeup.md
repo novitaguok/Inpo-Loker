@@ -319,9 +319,9 @@ Adjust this list based on what is actually working at submission time.
 
 ## Project Links
 
-- **Public repository:** `[FILL REPOSITORY URL]`
-- **Kaggle Notebook:** `[FILL KAGGLE NOTEBOOK URL OR N/A]`
-- **Deployed application:** `[FILL DEPLOYED APP URL OR N/A]`
+- **Public repository:** `https://github.com/novitaguok/Inpo-Loker.git`
+- **Kaggle Notebook:** `N/A`
+- **Deployed application:** `http://localhost:5173/`
 - **Public YouTube demo:** `[FILL YOUTUBE URL]`
 - **Public Medium or Dev.to article:** `[FILL BLOG URL]`
 
@@ -329,37 +329,36 @@ All links should be tested in an incognito or private browser before submission.
 
 ## Instructions to Run or Test
 
-### Option 1 — Deployed application
+### Option 1 — Local development instance
 
-1. Open the deployed application:
-   `[FILL APP URL]`
-2. Paste a job offer or upload a screenshot.
-3. Click **Analyze**.
-4. Review the extracted details, evidence-linked signals, and verification questions.
-5. Copy the generated verification message.
-6. Open the recruiter-response section.
-7. Paste a recruiter response.
-8. Click **Recheck**.
-9. Review the updated findings and recommendation.
+1. Open the running application in your browser:
+   `http://localhost:5173/`
+2. Select a Golden Demo test scenario or paste a job offer / upload a screenshot.
+3. Click **Cek Risiko Sekarang / Analisis Lowongan Kerja dengan Gemma AI**.
+4. Review extracted details, evidence-linked risk signals, and missing information.
+5. Click **Lanjutkan ke Rencana Verifikasi** to view verification questions and copy the generated safe reply message.
+6. Under **Recheck & Bandingkan Balasan Recruiter**, click `[Kaggle Writeup Test Preset]` or paste the recruiter's answer.
+7. Click **Bandingkan Balasan Recruiter dengan Gemma AI**.
+8. Review updated risk score, newly detected risk signals, and updated safety recommendation.
 
-### Option 2 — Local setup
+### Option 2 — Local setup from repository
 
 ```bash
-git clone [REPOSITORY URL]
-cd inpoLoker
+git clone https://github.com/novitaguok/Inpo-Loker.git
+cd Inpo-Loker
 ```
 
 Then follow the project’s setup instructions:
 
 ```bash
-[FILL COMMAND, FOR EXAMPLE npm install]
-[FILL COMMAND, FOR EXAMPLE npm run dev]
+npm install
+npm run dev
 ```
 
 Open:
 
 ```text
-[FILL LOCAL URL, FOR EXAMPLE http://localhost:3000]
+http://localhost:5173/
 ```
 
 ### Golden demo input
