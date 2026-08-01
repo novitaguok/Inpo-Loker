@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# Internal documentation (keep local only)
+info-loker.md
+inpoLoker-kaggle-writeup.md
+judging-criteria.md
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
